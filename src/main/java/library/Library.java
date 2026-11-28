@@ -59,5 +59,14 @@ public class Library {
         }
         return n;
     }
-    
+
+    // Added in Part D, on the branch feature/search
+    public List<Book> searchByTitle(String keyword) {
+        String k = keyword.toLowerCase();
+        List<Book> result = new ArrayList<>();
+        for (Book book : books.values()) {
+            if (book.getTitle().toLowerCase().contains(k)) result.add(book);
+        }
+        return result;
+    }
 }
