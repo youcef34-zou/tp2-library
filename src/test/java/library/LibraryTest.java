@@ -72,5 +72,10 @@ class LibraryTest {
         assertEquals(new Book(ISBN, "A", 2000), new Book(ISBN, "B", 2001));
     }
 
-   
+
+    @Test
+    void searchIgnoresCase() {
+        assertEquals(1, library.searchByTitle("software").size());
+        assertTrue(library.searchByTitle("zzz").isEmpty());
+    }
 }
