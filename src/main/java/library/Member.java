@@ -12,3 +12,4 @@ public class Member {
     public String getNumber() { return number; }
     public String getName() { return name; }
 }
+// note
